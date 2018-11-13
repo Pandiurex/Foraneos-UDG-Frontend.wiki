@@ -1,2 +1,0 @@
-## Foráneos UDG:
-* [Summary]()
