@@ -1,1 +1,2 @@
-[https://foraneos-udg.tk/](Foráneos UdeG)
+### Enlace para la página web:
+* [Foráneos UdeG](https://foraneos-udg.tk/)
